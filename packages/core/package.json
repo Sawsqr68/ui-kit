@@ -71,7 +71,7 @@
   },
   "dependencies": {
     "multiformats": "^13.2.2",
-    "nanoid": "^5.0.7",
+    "nanoid": "^5.0.9",
     "zustand": "^4.5.5"
   },
   "devDependencies": {
